@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "home": {
+      "title": "Maria Morreres · Psicòloga general sanitària",
+      "description": "Maria Morreres, psicòloga general sanitària. Acompanyament psicològic a infants, adolescents i persones adultes. Reserva la teva primera sessió a través de Doctoralia."
+    },
+    "about": {
+      "title": "Sobre mi · Maria Morreres, psicòloga",
+      "description": "Coneix Maria Morreres, psicòloga general sanitària col·legiada: la seva manera de treballar, la seva formació i una mirada propera, integradora i respectuosa amb els ritmes de cada persona."
+    },
+    "support": {
+      "title": "Acompanyament psicològic · Maria Morreres",
+      "description": "Acompanyament psicològic per a infants, adolescents i persones adultes: autoestima, ansietat, vincles, dol i canvis vitals. Com començar i preguntes freqüents."
+    },
+    "resources": {
+      "title": "Recursos i reflexions · Maria Morreres",
+      "description": "Eines descarregables gratuïtes per mirar cap endins i petites reflexions sobre la psicologia i la nostra manera de viure, sentir i vincular-nos."
+    },
+    "contact": {
+      "title": "Contacte i reserva · Maria Morreres",
+      "description": "Consulta la disponibilitat i reserva la teva primera sessió amb Maria Morreres directament a través de Doctoralia."
+    }
+  },
+  "a11y": {
+    "skip": "Salta al contingut",
+    "menu": "Obre el menú",
+    "menuClose": "Tanca el menú",
+    "mainNav": "Navegació principal",
+    "langSwitch": "Canvia l’idioma",
+    "home": "Maria Morreres — Inici",
+    "newTab": "(s’obre en una pestanya nova)"
+  },
+  "nav": {
+    "home": "Inici",
+    "about": "Sobre mi",
+    "support": "Acompanyament",
+    "resources": "Recursos i reflexions",
+    "book": "Reserva una sessió"
+  },
+  "brand": {
+    "tagline": "Maria Morreres · Psicòloga"
+  },
+  "hero": {
+    "eyebrow": "Maria Morreres · Psicòloga general sanitària",
+    "title": "No cal tenir totes les respostes <span class=\"hand-accent hand-accent--underline\">per començar.</span>",
+    "lead": "Un espai per comprendre què et passa, explorar què sents i trobar noves maneres de relacionar-te amb tu i amb els altres.",
+    "cta1": "Reserva una sessió",
+    "cta2": "Coneix-me",
+    "note": "Podem anar descobrint-ho juntes.",
+    "alt": "Retrat de Maria Morreres somrient, amb una camiseta de ratlles",
+    "altSmall": "Un arbre sol en un turó a l’horabaixa"
+  },
+  "intro": {
+    "text": "De vegades sabem què ens passa. D’altres, només sentim que alguna cosa no acaba d’encaixar. No cal tenir clar què vols treballar per començar: podem anar descobrint-ho juntes, al teu ritme."
+  },
+  "areas": {
+    "title": "En què et puc <span class=\"hand-accent hand-accent--underline\">acompanyar?</span>",
+    "i1": "Infància i adolescència",
+    "i2": "Persones adultes",
+    "i3": "Autoestima i identitat",
+    "i4": "Ansietat i pors",
+    "i5": "Vincles i relacions",
+    "i6": "Dol i canvis vitals",
+    "cta": "Descobreix l’acompanyament"
+  },
+  "quote": {
+    "l1": "Un vincle segur no ens impedeix marxar.",
+    "l2": "Ens dona un lloc on tornar.",
+    "alt": "Una persona en bicicleta per un camí que s’acosta al mar, sota un cel carregat de núvols"
+  },
+  "outside": {
+    "kicker": "Més enllà de la consulta",
+    "title": "Un espai també fora de consulta",
+    "text": "La psicologia no s’acaba quan sortim de consulta. Aviat trobaràs aquí petites propostes, materials i reflexions per continuar explorant allò que et mou.",
+    "soon": "Properament disponible"
+  },
+  "about": {
+    "kicker": "Sobre mi",
+    "title": "Hola, soc Maria Morreres.",
+    "lead": "Psicòloga general sanitària col·legiada. També soc la germana petita de la família, amiga i companya.",
+    "p1": "Entenc la vida i els seus vincles com un conjunt de peces. Algunes encaixen amb facilitat, gairebé sense adonar-nos-en. D’altres, en canvi, sembla que no acabin de trobar el seu lloc.",
+    "p2": "Per mi, la psicologia té molt a veure amb això: amb aturar-nos, escoltar, comprendre i descobrir com podem donar sentit a allò que ens passa.",
+    "p3": "Des d’una mirada propera, integradora i respectuosa amb els ritmes de cada persona, ofereixo un espai on poder expressar-se, explorar les pròpies emocions i trobar eines per afrontar les dificultats del dia a dia.",
+    "p4": "No es tracta de canviar qui som, sinó d’entendre’ns millor i descobrir noves maneres de relacionar-nos amb nosaltres mateixos, amb els altres i amb allò que ens envolta.",
+    "workTitle": "La meva manera de treballar",
+    "workText": "M’agrada incorporar recursos visuals, creatius i vivencials quan tenen sentit dins del procés. Entenc el diagnòstic com una possible eina de comprensió, no com una definició de qui és una persona. L’acompanyament s’adapta a cada història, necessitat i moment vital.",
+    "eduTitle": "Formació",
+    "edu1": "Grau en Psicologia — Blanquerna, Universitat Ramon Llull",
+    "edu2": "Màster en Psicologia General Sanitària — Universitat de València",
+    "edu3": "Màster en Estratègia i Creativitat — Blanquerna, Universitat Ramon Llull",
+    "copc": "Col·legiada al COPC, núm. [número pendent]",
+    "alt": "Maria Morreres escrivint en una llibreta, asseguda en una butaca negra",
+    "altSmall": "Maria Morreres al seu despatx, somrient davant l’ordinador"
+  },
+  "support": {
+    "kicker": "Acompanyament",
+    "title": "Cada història té el seu ritme.",
+    "childTitle": "Infància",
+    "childText": "Acompanyar els infants a comprendre què senten, expressar les seves necessitats i desenvolupar eines per afrontar situacions difícils. El joc i els recursos creatius poden facilitar aquest procés. La col·laboració amb les famílies forma part de l’acompanyament quan és necessari.",
+    "teenTitle": "Adolescència",
+    "teenText": "L’adolescència és una etapa de canvis, preguntes i construcció de la identitat. Un espai propi pot ajudar a explorar l’autoestima, les relacions, la pressió social, les pors i la manera d’estar al món.",
+    "adultTitle": "Persones adultes",
+    "adultText": "Un espai per comprendre patrons, emocions i experiències que generen malestar, explorar les pròpies necessitats i construir maneres d’afrontar les dificultats que tinguin sentit per a cada persona.",
+    "workAreas": "Àrees de <span class=\"hand-accent hand-accent--underline\">treball</span>",
+    "w1": "Autoestima i autoconeixement",
+    "w2": "Regulació emocional",
+    "w3": "Ansietat i por",
+    "w4": "Vincles i relacions",
+    "w5": "Dol i canvis vitals",
+    "w6": "Dificultats socials i assetjament escolar",
+    "w7": "Ús de pantalles",
+    "w8": "Adaptació a canvis familiars",
+    "startTitle": "Com <span class=\"hand-accent hand-accent--underline\">començar</span>",
+    "startText": "A la primera sessió ens coneixerem, parlarem d’allò que et porta a consulta i valorarem quin tipus d’acompanyament es pot ajustar a les teves necessitats. No cal preparar res ni saber per on començar.",
+    "startCta": "Reserva una primera sessió a Doctoralia",
+    "altChild": "Una nena somrient i traient la llengua",
+    "altTeen": "Un camí que baixa entre roques cap al mar",
+    "altAdult": "Maria Morreres escrivint en una llibreta"
+  },
+  "resources": {
+    "kicker": "Per emportar-te",
+    "title": "Recursos",
+    "text": "Petites eines per mirar cap endins, posar paraules al que sentim i obrir noves preguntes. Pots descarregar els materials gratuïtament i utilitzar-los al teu ritme.",
+    "r1Title": "La motxilla que porto",
+    "r1Text": "Identificar responsabilitats i preocupacions que carreguem.",
+    "r2Title": "Allò que m’emporto",
+    "r2Text": "Una reflexió sobre experiències, aprenentatges i allò que triem conservar.",
+    "r3Title": "No tot el que penso és un fet",
+    "r3Text": "Diferenciar pensaments, interpretacions i fets.",
+    "r4Title": "El meu mapa emocional",
+    "r4Text": "Explorar emocions i necessitats en diferents espais de la nostra vida.",
+    "r5Title": "Una carta al meu jo de demà",
+    "r5Text": "Una proposta de reflexió i autocura.",
+    "download": "Descarrega el recurs",
+    "soon": "Properament",
+    "pdf": "PDF · gratuït · sense registre",
+    "disclaimer": "Els materials no substitueixen l’avaluació ni l’acompanyament psicològic individualitzat."
+  },
+  "reflections": {
+    "kicker": "Una mirada al quotidià",
+    "title": "Reflexions",
+    "text": "Un lloc per compartir preguntes, idees i petites reflexions sobre la psicologia i la nostra manera de viure, sentir i vincular-nos.",
+    "label": "Primer article",
+    "articleTitle": "Posar límits també és cuidar",
+    "articleText": "De vegades confonem cuidar una relació amb estar sempre disponibles. Dir que no pot despertar culpa, especialment quan hem après a prioritzar les necessitats dels altres. Però reconèixer els nostres límits ens permet relacionar-nos d’una manera més conscient. Potser la pregunta no és únicament què necessita l’altra persona, sinó també què necessito jo per ser present en aquesta relació.",
+    "otherTitle": "Properament",
+    "t1": "Per què em costa demanar ajuda?",
+    "t2": "Acompanyar sense resoldre-ho tot",
+    "t3": "No saber què sento també és un punt de partida",
+    "alt": "Un camp obert sota un cel de núvols, amb una casa al fons"
+  },
+  "faq": {
+    "kicker": "Dubtes habituals",
+    "title": "Preguntes freqüents",
+    "q1": "Necessito saber què em passa abans de començar?",
+    "a1": "No. La primera sessió també serveix per explorar què et preocupa i què necessites.",
+    "q2": "Quant costa una sessió?",
+    "a2": "Primera sessió: 60 €. Sessions posteriors: 50 €.",
+    "q3": "Quant dura una sessió?",
+    "a3": "[Durada pendent de confirmar]",
+    "q4": "Com funciona la teràpia amb menors?",
+    "a4": "S’adapta a l’edat i les necessitats del menor, amb la participació dels seus responsables legals quan correspongui i respectant la seva intimitat i el marc legal.",
+    "q5": "El que explico a consulta és confidencial?",
+    "a5": "La informació es tracta de manera confidencial, dins dels límits legals i deontològics aplicables, que s’expliquen en iniciar el procés.",
+    "q6": "Puc cancel·lar o canviar una visita?",
+    "a6": "[Política de cancel·lació pendent d’incorporar]",
+    "q7": "Hi ha sessions en línia?",
+    "a7": "[Modalitat en línia pendent de confirmar]"
+  },
+  "contact": {
+    "kicker": "Contacte i reserva",
+    "title": "T’agradaria començar?",
+    "text": "Pots consultar la disponibilitat i reservar directament a través de Doctoralia.",
+    "closing": "Cada procés comença d’una manera diferent. Si sents que aquest pot ser el teu moment, ens podem conèixer.",
+    "closingCta": "Reserva una primera sessió",
+    "widgetNote": "Agenda en línia a Doctoralia",
+    "openDoctoralia": "Obre el meu perfil a Doctoralia",
+    "locations": "Ubicacions",
+    "locationsText": "[Centres i adreces pendents de confirmar]",
+    "email": "Correu professional",
+    "emailText": "[correu pendent]",
+    "instagram": "Instagram",
+    "instagramText": "[usuari pendent]",
+    "widgetFallback": "Reserva una cita",
+    "widgetTitle": "Giny de reserva de cites"
+  },
+  "footer": {
+    "text": "Maria Morreres · Psicòloga general sanitària",
+    "legal": "Avís legal",
+    "privacy": "Política de privacitat",
+    "cookies": "Cookies",
+    "rights": "Tots els drets reservats.",
+    "top": "Torna amunt"
+  },
+  "legal": {
+    "title": "Informació legal",
+    "pending": "Pàgina pendent de redacció i revisió legal abans de la publicació.",
+    "legalTitle": "Avís legal",
+    "legalText": "[Dades identificatives de la titular, número de col·legiació i dades de contacte. Pendent.]",
+    "privacyTitle": "Política de privacitat",
+    "privacyText": "[Tractament de dades personals, finalitat, drets i contacte. Pendent. No se sol·licitarà informació clínica en formularis generals.]",
+    "cookiesTitle": "Política de cookies",
+    "cookiesText": "[Cookies i tecnologies utilitzades, inclosa el giny de reserves de Doctoralia, i gestió del consentiment. Pendent.]",
+    "back": "Torna a l’inici"
+  },
+  "notFound": {
+    "title": "Pàgina no trobada",
+    "text": "Aquesta pàgina no existeix o s’ha canviat de lloc.",
+    "back": "Torna a l’inici"
+  }
+}

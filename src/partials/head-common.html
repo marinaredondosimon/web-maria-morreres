@@ -1,0 +1,35 @@
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#f3eee3" />
+<meta name="color-scheme" content="light" />
+<script>
+  /* Si el visitante usa español, se espera a traducir antes de mostrar la página (evita ver el catalán un instante). */
+  (function () {
+    try {
+      var l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('maria-lang')
+      if (l === 'es') {
+        document.documentElement.classList.add('i18n-pending')
+        setTimeout(function () { document.documentElement.classList.remove('i18n-pending') }, 2500)
+      }
+    } catch (e) {}
+  })()
+</script>
+<style>
+  /* Crítico (antes de que cargue el CSS principal): en móvil el menú nace oculto. */
+  @media (max-width: 1260px) { .main-nav { visibility: hidden; } }
+  /* Y el enlace «Salta al contingut» no se ve nunca salvo con el foco del teclado. */
+  .skip-link:not(:focus) { position: absolute; left: 0; top: 0; transform: translateY(-300%); }
+</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Maria Morreres" />
+<meta property="og:locale" content="ca_ES" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:image" content="%VITE_SITE_URL%/images/maria-retrat-800.jpg" />
+<link rel="preload" href="/fonts/swiss721-light.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/swiss721-roman.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/swiss721-medium.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/fonts/professor-regular.woff2" as="font" type="font/woff2" crossorigin />
+<!-- El CSS va en la cabecera (no importado desde JS): así tampoco en desarrollo se ve la página sin estilos al cambiar de página. -->
+<link rel="stylesheet" href="/src/styles/main.css" />
+<script type="module" src="/src/main.js"></script>

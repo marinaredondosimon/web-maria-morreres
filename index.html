@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <!-- @include head-common -->
+    <title data-i18n="meta.home.title"></title>
+    <meta name="description" content="" data-i18n-attr="content:meta.home.description" />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+    <meta property="og:title" content="" data-i18n-attr="content:meta.home.title" />
+    <meta property="og:description" content="" data-i18n-attr="content:meta.home.description" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Psychologist",
+        "name": "Maria Morreres",
+        "description": "Psicòloga general sanitària",
+        "url": "%VITE_SITE_URL%/",
+        "image": "%VITE_SITE_URL%/images/maria-retrat-800.jpg",
+        "sameAs": ["https://www.doctoralia.es/perfil/maria-morreres"],
+        "knowsLanguage": ["ca", "es"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contingut" data-i18n="a11y.skip"></a>
+    <!-- @include sprite -->
+    <!-- @include header -->
+
+    <main id="contingut" tabindex="-1">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+            <h1 class="hero-title" data-i18n="hero.title"></h1>
+            <p class="lead" data-i18n="hero.lead"></p>
+            <div class="btn-row">
+              <a class="btn btn--cream" href="contacte.html#reserva">
+                <span data-i18n="hero.cta1"></span>
+                <svg class="icon" aria-hidden="true"><use href="#d-arrow-r" /></svg>
+              </a>
+              <a class="btn btn--outline-cream" href="sobre-mi.html" data-i18n="hero.cta2"></a>
+            </div>
+          </div>
+
+          <div class="hero-collage">
+            <figure class="photo photo--lg tape-top tape--sand" style="--rot: -1.6deg">
+              <img src="/images/maria-retrat-800.jpg" srcset="/images/maria-retrat-800.jpg 600w, /images/maria-retrat-1600.jpg 1086w" sizes="(min-width: 900px) 40vw, 80vw" width="600" height="800" data-i18n-attr="alt:hero.alt" fetchpriority="high" />
+            </figure>
+            <figure class="photo photo--sm photo--sketch sketch--cream" style="--rot: 3.2deg">
+              <img src="/images/arbre-800.jpg" srcset="/images/arbre-800.jpg 800w, /images/arbre-1600.jpg 1600w" sizes="(min-width: 900px) 40vw, 90vw" width="800" height="600" data-i18n-attr="alt:hero.altSmall" />
+            </figure>
+            <p class="handnote" data-i18n="hero.note"></p>
+            <svg class="doodle collage-arrow" aria-hidden="true"><use href="#d-arrow" /></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro section">
+        <div class="container intro-grid">
+          <p class="intro-text" data-i18n="intro.text"></p>
+        </div>
+      </section>
+
+      <section class="areas" aria-labelledby="areas-title">
+        <div class="container">
+          <h2 class="areas-title" id="areas-title" data-i18n="areas.title"></h2>
+          <ul role="list" class="areas-grid">
+            <li><svg class="doodle" aria-hidden="true"><use href="#d-sprout" /></svg><span data-i18n="areas.i1"></span></li>
+            <li><svg class="doodle" aria-hidden="true"><use href="#d-sun" /></svg><span data-i18n="areas.i2"></span></li>
+            <li><svg class="doodle" aria-hidden="true"><use href="#d-mountain" /></svg><span data-i18n="areas.i3"></span></li>
+            <li><svg class="doodle" aria-hidden="true"><use href="#d-scribble" /></svg><span data-i18n="areas.i4"></span></li>
+            <li><svg class="doodle" aria-hidden="true"><use href="#d-rings" /></svg><span data-i18n="areas.i5"></span></li>
+            <li><svg class="doodle" aria-hidden="true"><use href="#d-wave" /></svg><span data-i18n="areas.i6"></span></li>
+          </ul>
+          <a class="link-arrow" href="acompanyament.html">
+            <span data-i18n="areas.cta"></span>
+            <svg class="icon" aria-hidden="true"><use href="#d-arrow-r" /></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- @include about-teaser -->
+
+      <section class="quote-band">
+        <img class="quote-band-img" src="/images/cami-bici-1600.jpg" srcset="/images/cami-bici-800.jpg 800w, /images/cami-bici-1600.jpg 1600w, /images/cami-bici-2400.jpg 2400w" sizes="100vw" width="1600" height="1055" loading="lazy" decoding="async" data-i18n-attr="alt:quote.alt" />
+        <blockquote class="quote-band-text">
+          <p><span data-i18n="quote.l1"></span><br /><span data-i18n="quote.l2"></span></p>
+        </blockquote>
+      </section>
+
+      <section class="outside section">
+        <div class="container outside-grid">
+          <div class="outside-photos" aria-hidden="true">
+            <figure class="photo tape-top tape--burgundy" style="--rot: -2deg">
+              <img src="/images/arc-mar-800.jpg" srcset="/images/arc-mar-800.jpg 600w, /images/arc-mar-1600.jpg 1200w" sizes="(min-width: 900px) 40vw, 90vw" width="600" height="800" loading="lazy" decoding="async" alt="" />
+            </figure>
+          </div>
+          <div class="outside-copy">
+            <p class="eyebrow" data-i18n="outside.kicker"></p>
+            <h2 data-i18n="outside.title"></h2>
+            <p class="lead" data-i18n="outside.text"></p>
+            <p class="soon-badge" data-i18n="outside.soon"></p>
+          </div>
+        </div>
+      </section>
+      <!-- @include cta -->
+    </main>
+
+    <!-- @include footer -->
+  </body>
+</html>

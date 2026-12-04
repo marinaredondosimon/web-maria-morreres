@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <!-- @include head-common -->
+    <title data-i18n="meta.resources.title"></title>
+    <meta name="description" content="" data-i18n-attr="content:meta.resources.description" />
+    <!-- Página aún sin publicar: fuera del menú y del sitemap. Quitar "noindex" y añadirla al menú y al sitemap al publicarla. -->
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="%VITE_SITE_URL%/recursos.html" />
+    <meta property="og:title" content="" data-i18n-attr="content:meta.resources.title" />
+    <meta property="og:description" content="" data-i18n-attr="content:meta.resources.description" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contingut" data-i18n="a11y.skip"></a>
+    <!-- @include sprite -->
+    <!-- @include header -->
+
+    <main id="contingut" tabindex="-1">
+      <section class="resources section" id="recursos" aria-labelledby="resources-title">
+        <div class="container">
+          <header class="section-head section-head--split">
+            <div>
+              <p class="eyebrow" data-i18n="resources.kicker"></p>
+              <h1 class="page-title" id="resources-title" data-i18n="resources.title"></h1>
+            </div>
+            <p class="lead" data-i18n="resources.text"></p>
+          </header>
+
+          <!--
+            Per activar la descàrrega d'un recurs: posa el PDF a /public/recursos/ i, a l'enllaç
+            corresponent, substitueix href="#" per la ruta (p. ex. href="/recursos/la-motxilla-que-porto.pdf")
+            i elimina l'atribut aria-disabled. Si l'enllaç no està actiu mostra "Properament".
+          -->
+          <ul role="list" class="resource-grid">
+            <li class="resource-card" style="--tilt: -0.8deg">
+              <span class="resource-num" aria-hidden="true">01</span>
+              <h2 class="h3" data-i18n="resources.r1Title"></h2>
+              <p data-i18n="resources.r1Text"></p>
+              <span class="resource-dl" data-slug="la-motxilla-que-porto"><span class="dl-label" data-i18n="resources.soon"></span><svg class="icon" aria-hidden="true"><use href="#d-down" /></svg></span>
+            </li>
+            <li class="resource-card resource-card--green" style="--tilt: 0.9deg">
+              <span class="resource-num" aria-hidden="true">02</span>
+              <h2 class="h3" data-i18n="resources.r2Title"></h2>
+              <p data-i18n="resources.r2Text"></p>
+              <span class="resource-dl" data-slug="allo-que-memporto"><span class="dl-label" data-i18n="resources.soon"></span><svg class="icon" aria-hidden="true"><use href="#d-down" /></svg></span>
+            </li>
+            <li class="resource-card resource-card--burgundy" style="--tilt: -0.5deg">
+              <span class="resource-num" aria-hidden="true">03</span>
+              <h2 class="h3" data-i18n="resources.r3Title"></h2>
+              <p data-i18n="resources.r3Text"></p>
+              <span class="resource-dl" data-slug="no-tot-el-que-penso-es-un-fet"><span class="dl-label" data-i18n="resources.soon"></span><svg class="icon" aria-hidden="true"><use href="#d-down" /></svg></span>
+            </li>
+            <li class="resource-card" style="--tilt: 0.7deg">
+              <span class="resource-num" aria-hidden="true">04</span>
+              <h2 class="h3" data-i18n="resources.r4Title"></h2>
+              <p data-i18n="resources.r4Text"></p>
+              <span class="resource-dl" data-slug="el-meu-mapa-emocional"><span class="dl-label" data-i18n="resources.soon"></span><svg class="icon" aria-hidden="true"><use href="#d-down" /></svg></span>
+            </li>
+            <li class="resource-card resource-card--green" style="--tilt: -0.9deg">
+              <span class="resource-num" aria-hidden="true">05</span>
+              <h2 class="h3" data-i18n="resources.r5Title"></h2>
+              <p data-i18n="resources.r5Text"></p>
+              <span class="resource-dl" data-slug="una-carta-al-meu-jo-de-dema"><span class="dl-label" data-i18n="resources.soon"></span><svg class="icon" aria-hidden="true"><use href="#d-down" /></svg></span>
+            </li>
+          </ul>
+          <p class="fineprint" data-i18n="resources.disclaimer"></p>
+        </div>
+      </section>
+
+      <section class="reflections section" id="reflexions" aria-labelledby="reflections-title">
+        <div class="container reflections-grid">
+          <header class="section-head">
+            <p class="eyebrow" data-i18n="reflections.kicker"></p>
+            <h2 id="reflections-title" data-i18n="reflections.title"></h2>
+            <p class="lead" data-i18n="reflections.text"></p>
+            <figure class="photo photo--wide tape-top tape--sand" style="--rot: -1deg">
+              <img src="/images/camp-nuvols-800.jpg" srcset="/images/camp-nuvols-800.jpg 800w, /images/camp-nuvols-1600.jpg 1098w" sizes="(min-width: 900px) 32rem, 90vw" width="800" height="521" loading="lazy" decoding="async" data-i18n-attr="alt:reflections.alt" />
+            </figure>
+          </header>
+
+          <div class="reflections-body">
+            <article class="paper-article">
+              <p class="eyebrow" data-i18n="reflections.label"></p>
+              <h3 data-i18n="reflections.articleTitle"></h3>
+              <p class="article-text" data-i18n="reflections.articleText"></p>
+            </article>
+            <div class="topics">
+              <p class="eyebrow" data-i18n="reflections.otherTitle"></p>
+              <ul role="list">
+                <li data-i18n="reflections.t1"></li>
+                <li data-i18n="reflections.t2"></li>
+                <li data-i18n="reflections.t3"></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- @include cta -->
+    </main>
+
+    <!-- @include footer -->
+  </body>
+</html>

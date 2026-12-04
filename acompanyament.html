@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <!-- @include head-common -->
+    <title data-i18n="meta.support.title"></title>
+    <meta name="description" content="" data-i18n-attr="content:meta.support.description" />
+    <link rel="canonical" href="%VITE_SITE_URL%/acompanyament.html" />
+    <meta property="og:title" content="" data-i18n-attr="content:meta.support.title" />
+    <meta property="og:description" content="" data-i18n-attr="content:meta.support.description" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contingut" data-i18n="a11y.skip"></a>
+    <!-- @include sprite -->
+    <!-- @include header -->
+
+    <main id="contingut" tabindex="-1">
+      <section class="support section" id="acompanyament" aria-labelledby="support-title">
+        <div class="container">
+          <header class="section-head">
+            <p class="eyebrow" data-i18n="support.kicker"></p>
+            <h1 class="page-title" id="support-title" data-i18n="support.title"></h1>
+          </header>
+
+          <div class="support-cards">
+            <article class="support-card">
+              <figure class="photo photo--sketch" style="--rot: -1.2deg">
+                <img src="/images/infant-800.jpg" srcset="/images/infant-800.jpg 800w, /images/infant-1600.jpg 1024w" sizes="(min-width: 900px) 360px, (min-width: 640px) 36rem, 100vw" width="800" height="528" data-i18n-attr="alt:support.altChild" />
+              </figure>
+              <h2 class="h3" data-i18n="support.childTitle"></h2>
+              <p data-i18n="support.childText"></p>
+            </article>
+            <article class="support-card">
+              <figure class="photo photo--sketch sketch--sage" style="--rot: 1.3deg">
+                <img src="/images/cami-mar-800.jpg" srcset="/images/cami-mar-800.jpg 528w, /images/cami-mar-1600.jpg 1055w" sizes="(min-width: 900px) 360px, (min-width: 640px) 36rem, 100vw" width="528" height="800" data-i18n-attr="alt:support.altTeen" />
+              </figure>
+              <h2 class="h3" data-i18n="support.teenTitle"></h2>
+              <p data-i18n="support.teenText"></p>
+            </article>
+            <article class="support-card">
+              <figure class="photo photo--sketch" style="--rot: -0.8deg">
+                <img src="/images/maria-muntanya-800.jpg" srcset="/images/maria-muntanya-800.jpg 600w, /images/maria-muntanya-1600.jpg 1200w" sizes="(min-width: 900px) 360px, (min-width: 640px) 36rem, 100vw" width="600" height="800" alt="" />
+              </figure>
+              <h2 class="h3" data-i18n="support.adultTitle"></h2>
+              <p data-i18n="support.adultText"></p>
+            </article>
+          </div>
+
+          <div class="support-more">
+            <div class="work-areas">
+              <h2 class="h3" data-i18n="support.workAreas"></h2>
+              <ul role="list" class="chips">
+                <li data-i18n="support.w1"></li>
+                <li data-i18n="support.w2"></li>
+                <li data-i18n="support.w3"></li>
+                <li data-i18n="support.w4"></li>
+                <li data-i18n="support.w5"></li>
+                <li data-i18n="support.w6"></li>
+                <li data-i18n="support.w7"></li>
+                <li data-i18n="support.w8"></li>
+              </ul>
+            </div>
+            <div class="start-card">
+              <h2 class="h3" data-i18n="support.startTitle"></h2>
+              <p data-i18n="support.startText"></p>
+              <a class="btn btn--primary" href="contacte.html#reserva">
+                <span data-i18n="support.startCta"></span>
+                <svg class="icon" aria-hidden="true"><use href="#d-arrow-r" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section" id="preguntes" aria-labelledby="faq-title">
+        <div class="container faq-grid">
+          <header class="section-head">
+            <p class="eyebrow" data-i18n="faq.kicker"></p>
+            <h2 id="faq-title" data-i18n="faq.title"></h2>
+          </header>
+          <div class="faq-list">
+            <details><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
+            <details><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
+            <!-- Els elements amb "hidden" estan pendents de confirmar: quan tinguis la resposta, edita el text a src/locales/*.json i elimina "hidden" -->
+            <details data-pending hidden><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
+            <details><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
+            <details><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details>
+            <details data-pending hidden><summary data-i18n="faq.q6"></summary><p data-i18n="faq.a6"></p></details>
+            <details data-pending hidden><summary data-i18n="faq.q7"></summary><p data-i18n="faq.a7"></p></details>
+          </div>
+        </div>
+      </section>
+
+      <!-- @include cta -->
+    </main>
+
+    <!-- @include footer -->
+  </body>
+</html>

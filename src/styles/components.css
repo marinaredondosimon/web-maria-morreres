@@ -1,0 +1,401 @@
+/* ---------- Eyebrow con línea ---------- */
+.eyebrow::after {
+  content: '';
+  flex: 0 0 3.2rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.55;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 1rem 1.7rem;
+  font: 500 0.8rem/1.35 var(--font-main);
+  text-align: center;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), transform 0.25s var(--ease), border-color 0.25s;
+}
+@media (hover: hover) {
+  .btn:hover { transform: translateY(-2px); }
+}
+.btn:active { transform: translateY(0); }
+.btn--sm { padding: 0.85rem 1.2rem; font-size: 0.76rem; white-space: nowrap; }
+
+.btn--primary { background: var(--burgundy); color: var(--cream); }
+@media (hover: hover) {
+  .btn--primary:hover { background: var(--burgundy-soft); }
+}
+
+.btn--cream { background: var(--cream); color: var(--burgundy); }
+@media (hover: hover) {
+  .btn--cream:hover { background: var(--cream-light); }
+}
+.btn--outline-cream { border-color: rgba(243, 238, 227, 0.6); color: var(--cream); }
+@media (hover: hover) {
+  .btn--outline-cream:hover { background: var(--cream); color: var(--burgundy); }
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.link-arrow::before {
+  /* amplía la zona táctil sin cambiar el aspecto */
+  content: '';
+  position: absolute;
+  inset: -0.8rem -0.4rem -0.5rem;
+}
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  position: relative;
+  padding-bottom: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--burgundy);
+  border-bottom: 1px solid currentColor;
+  transition: gap 0.25s var(--ease);
+}
+@media (hover: hover) {
+  .link-arrow:hover { gap: 1.1rem; }
+}
+
+/* ---------- Cabecera ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-h);
+  transition: box-shadow 0.3s;
+}
+/* El fondo difuminado va en un pseudo-elemento: un backdrop-filter en la propia cabecera
+   rompería el menú móvil (position: fixed quedaría atrapado dentro de la cabecera). */
+.site-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: color-mix(in srgb, var(--cream) 90%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.site-header.is-scrolled { box-shadow: 0 1px 0 rgba(60, 17, 21, 0.12); }
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  height: 100%;
+}
+
+.brand {
+  min-height: 44px;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  text-decoration: none;
+  color: var(--burgundy);
+}
+.brand-logo { width: 104px; height: auto; }
+.brand-tagline {
+  font-size: 0.64rem;
+  font-weight: 300;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.main-nav ul { display: flex; gap: clamp(0.9rem, 1.5vw, 1.8rem); }
+.main-nav a {
+  position: relative;
+  display: block;
+  padding: 0.4rem 0;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--ink);
+}
+.main-nav a::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 1px;
+  background: var(--burgundy);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+.main-nav a:focus-visible::after,
+.main-nav a[aria-current='page']::after { transform: scaleX(1); }
+@media (hover: hover) {
+  .main-nav a:hover::after { transform: scaleX(1); }
+}
+
+.header-actions { display: flex; align-items: center; gap: 1.2rem; }
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+}
+.lang-switch button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem 0.5rem;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.lang-switch button[aria-pressed='true'] {
+  color: var(--burgundy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.menu-toggle { display: none; }
+.nav-book { display: none; }
+
+@media (max-width: 1260px) {
+  .menu-toggle {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .menu-toggle-bars,
+  .menu-toggle-bars::before {
+    display: block;
+    width: 24px;
+    height: 1.5px;
+    background: var(--burgundy);
+    transition: translate 0.3s var(--ease), rotate 0.3s var(--ease);
+  }
+  .menu-toggle-bars { position: relative; translate: 0 -4px; }
+  .menu-toggle-bars::before { content: ''; position: absolute; left: 0; top: 0; translate: 0 8px; }
+  .menu-open .menu-toggle-bars { translate: 0 0; rotate: 45deg; }
+  .menu-open .menu-toggle-bars::before { translate: 0 0; rotate: -90deg; }
+
+  .main-nav {
+    position: fixed;
+    inset: var(--header-h) 0 0 0;
+    padding: 2rem var(--gutter) 3rem;
+    overflow-y: auto;
+    background: var(--cream);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+  }
+  /* La transición solo existe tras abrir el menú por primera vez (la activa main.js):
+     así no se ve al cargar la página ni al cruzar el punto de corte de 1260 px. */
+  .nav-animated .main-nav { transition: opacity 0.3s, transform 0.3s var(--ease), visibility 0.3s; }
+  .menu-open .main-nav { opacity: 1; visibility: visible; transform: none; }
+  .menu-open { overflow: hidden; }
+  .main-nav ul { flex-direction: column; gap: 0; }
+  .main-nav a {
+    padding: 1.1rem 0;
+    font-family: var(--font-main);
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    border-bottom: 1px solid rgba(60, 17, 21, 0.15);
+  }
+  .main-nav a::after { display: none; }
+  .main-nav a[aria-current='page'] { color: var(--burgundy); font-weight: 500; }
+  .nav-book { display: block; margin-top: 2rem; }
+  .main-nav .nav-book a {
+    display: inline-flex;
+    padding: 1rem 1.7rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--cream);
+    border: 1px solid transparent;
+  }
+}
+
+@media (max-width: 560px) {
+  .header-cta { display: none; }
+  .brand-tagline { display: none; }
+}
+
+/* ---------- Fotos con washi tape ---------- */
+.photo {
+  --tape: rgba(217, 199, 163, 0.85);
+  position: relative;
+  margin: 0;
+  padding: clamp(6px, 1vw, 10px);
+  background: var(--cream-light);
+  box-shadow: var(--shadow-paper);
+  rotate: var(--rot, 0deg);
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.92) contrast(0.98) sepia(0.06);
+}
+.photo::before {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  width: clamp(76px, 9vw, 112px);
+  height: 28px;
+  background-color: var(--tape);
+  background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.22) 0 5px, transparent 5px 10px);
+  box-shadow: 0 1px 2px rgba(60, 17, 21, 0.18);
+  clip-path: polygon(0 0, 100% 0, 98% 12%, 100% 25%, 98% 37%, 100% 50%, 98% 62%, 100% 75%, 98% 87%, 100% 100%, 0 100%, 2% 87%, 0 75%, 2% 62%, 0 50%, 2% 37%, 0 25%, 2% 12%);
+  pointer-events: none;
+}
+.tape-top::before { top: -14px; left: 50%; translate: -50% 0; rotate: -3deg; }
+.tape--sand { --tape: rgba(217, 199, 163, 0.85); }
+.tape--burgundy { --tape: rgba(110, 48, 52, 0.72); }
+
+/* ---------- Fotos con líneas a mano ----------
+   Variante de .photo: foto plana (sin marco de papel ni celo) rodeada por cuatro trazos
+   irregulares que se cruzan en las esquinas y sobresalen, como dibujados con rotulador.
+   Uso: <figure class="photo photo--sketch" style="--rot: -1deg"> ; color: sketch--sage (por defecto burdeos). */
+.photo--sketch {
+  --line: var(--burgundy-soft);
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.photo--sketch::before {
+  content: '';
+  position: absolute;
+  inset: -7%;
+  z-index: 2;
+  width: auto;
+  height: auto;
+  translate: none;
+  rotate: none;
+  clip-path: none;
+  box-shadow: none;
+  background: var(--line);
+  pointer-events: none;
+  --sketch: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath vector-effect='non-scaling-stroke' d='M0.5 3.7 Q30 2.8 60 3.4 T99.5 3'/%3E%3Cpath vector-effect='non-scaling-stroke' d='M1 96.8 Q35 97.7 65 96.9 T99 97.4'/%3E%3Cpath vector-effect='non-scaling-stroke' d='M3.4 0.8 Q2.8 35 3.6 65 T3.2 99.5'/%3E%3Cpath vector-effect='non-scaling-stroke' d='M96.6 0.5 Q97.3 30 96.5 62 T97 99'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask: var(--sketch) center / 100% 100% no-repeat;
+  mask: var(--sketch) center / 100% 100% no-repeat;
+}
+.sketch--sage { --line: #7f8460; }
+.sketch--cream { --line: var(--cream); }
+@media (max-width: 600px) {
+  .photo--sketch::before { inset: -3.5%; }
+}
+
+/* ---------- Aparición ---------- */
+.reveal {
+  opacity: 0;
+  translate: 0 18px;
+  transition: opacity 0.9s var(--ease), translate 0.9s var(--ease);
+}
+.reveal.is-visible { opacity: 1; translate: 0 0; }
+
+/* ---------- Fichas ---------- */
+.note-card {
+  padding: 1.8rem 1.8rem 1.4rem;
+  background: var(--cream-light);
+  box-shadow: var(--shadow-paper);
+}
+.note-card h3 { margin-bottom: 0.7em; }
+.note-card p:last-child, .note-card ul:last-child { margin-bottom: 0; }
+.note-card--green { background: var(--olive); color: var(--cream); }
+.note-card--green h2, .note-card--green h3 { color: #fff; }
+
+.plain-list li { padding: 0.55rem 0; border-top: 1px solid rgba(243, 238, 227, 0.25); }
+.plain-list li:first-child { border-top: 0; padding-top: 0; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.9rem 0.8rem; }
+/* Cada etiqueta es un papelito con sombra, ligeramente girado y con un punto de color */
+.chips li {
+  --dot: var(--sage);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1.05rem 0.6rem 0.9rem;
+  font-size: 0.94rem;
+  color: var(--burgundy);
+  background: var(--cream-light);
+  box-shadow: var(--shadow-paper);
+  rotate: -0.8deg;
+}
+.chips li::before {
+  content: '';
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dot);
+}
+.chips li:nth-child(2n) { rotate: 0.9deg; --dot: var(--sand); }
+.chips li:nth-child(3n) { rotate: -0.3deg; --dot: var(--burgundy-soft); }
+
+.handnote {
+  font-family: var(--font-hand);
+  font-size: clamp(1.05rem, 0.9rem + 0.6vw, 1.4rem);
+  line-height: 1.3;
+  color: var(--burgundy);
+}
+
+/* Palabras destacadas con letra a mano dentro de un titular (probar en el hero) */
+.hand-accent {
+  font-family: var(--font-hand);
+  font-size: 1.22em;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+/* Subrayado a mano (dos trazos) que ocupa todo el ancho de la frase */
+.hand-accent--underline {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.1em;
+}
+.hand-accent--underline::after {
+  content: '';
+  position: absolute;
+  left: -0.08em;
+  right: -0.12em;
+  bottom: 0;
+  height: 0.22em;
+  background: currentColor;
+  --underline: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 16' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='black' stroke-width='1.5' stroke-linecap='round'%3E%3Cpath vector-effect='non-scaling-stroke' d='M3 9c60-6 120-7 234-3M20 14c60-5 110-5 190-3'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask: var(--underline) center / 100% 100% no-repeat;
+  mask: var(--underline) center / 100% 100% no-repeat;
+}

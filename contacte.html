@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <!-- @include head-common -->
+    <title data-i18n="meta.contact.title"></title>
+    <meta name="description" content="" data-i18n-attr="content:meta.contact.description" />
+    <link rel="canonical" href="%VITE_SITE_URL%/contacte.html" />
+    <meta property="og:title" content="" data-i18n-attr="content:meta.contact.title" />
+    <meta property="og:description" content="" data-i18n-attr="content:meta.contact.description" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contingut" data-i18n="a11y.skip"></a>
+    <!-- @include sprite -->
+    <!-- @include header -->
+
+    <main id="contingut" tabindex="-1">
+      <section class="contact section" id="contacte" aria-labelledby="contact-title">
+        <div class="container">
+
+          <div class="contact-grid" id="reserva">
+            <div class="contact-copy">
+              <p class="eyebrow" data-i18n="contact.kicker"></p>
+              <h1 class="page-title" id="contact-title" data-i18n="contact.title"></h1>
+              <p class="lead" data-i18n="contact.text"></p>
+              <a class="link-arrow" href="https://www.doctoralia.es/perfil/maria-morreres" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="contact.openDoctoralia"></span>
+                <span class="sr-only" data-i18n="a11y.newTab"></span>
+                <svg class="icon" aria-hidden="true"><use href="#d-arrow-r" /></svg>
+              </a>
+
+              <!-- Dades pendents: treure "hidden" i completar el text als fitxers de locales quan es confirmin -->
+              <dl class="contact-data">
+                <div data-pending hidden><dt data-i18n="contact.locations"></dt><dd data-i18n="contact.locationsText"></dd></div>
+                <div data-pending hidden><dt data-i18n="contact.email"></dt><dd data-i18n="contact.emailText"></dd></div>
+                <div data-pending hidden><dt data-i18n="contact.instagram"></dt><dd data-i18n="contact.instagramText"></dd></div>
+              </dl>
+            </div>
+
+            <div class="widget-card" id="doctoralia-widget-wrap">
+              <!-- Giny oficial de Doctoralia. El script es carrega des de src/doctoralia.js quan l'usuari s'hi apropa. -->
+              <a id="zl-url" class="zl-url" href="https://www.doctoralia.es/perfil/maria-morreres" rel="nofollow" data-zlw-doctor="maria-morreres" data-zlw-type="big_with_calendar" data-zlw-opinion="false" data-zlw-hide-branding="true" data-zlw-saas-only="true" data-i18n-attr="data-zlw-a11y-title:contact.widgetTitle" data-i18n="contact.widgetFallback"></a>
+            </div>
+          </div>
+          <div class="closing">
+            <p class="closing-text" data-i18n="contact.closing"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @include footer -->
+  </body>
+</html>

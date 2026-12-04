@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "home": {
+      "title": "Maria Morreres · Psicóloga general sanitaria",
+      "description": "Maria Morreres, psicóloga general sanitaria. Acompañamiento psicológico a niños, adolescentes y personas adultas. Reserva tu primera sesión a través de Doctoralia."
+    },
+    "about": {
+      "title": "Sobre mí · Maria Morreres, psicóloga",
+      "description": "Conoce a Maria Morreres, psicóloga general sanitaria colegiada: su manera de trabajar, su formación y una mirada cercana, integradora y respetuosa con los ritmos de cada persona."
+    },
+    "support": {
+      "title": "Acompañamiento psicológico · Maria Morreres",
+      "description": "Acompañamiento psicológico para niños, adolescentes y personas adultas: autoestima, ansiedad, vínculos, duelo y cambios vitales. Cómo empezar y preguntas frecuentes."
+    },
+    "resources": {
+      "title": "Recursos y reflexiones · Maria Morreres",
+      "description": "Herramientas descargables gratuitas para mirar hacia dentro y pequeñas reflexiones sobre la psicología y nuestra manera de vivir, sentir y vincularnos."
+    },
+    "contact": {
+      "title": "Contacto y reserva · Maria Morreres",
+      "description": "Consulta la disponibilidad y reserva tu primera sesión con Maria Morreres directamente a través de Doctoralia."
+    }
+  },
+  "a11y": {
+    "skip": "Saltar al contenido",
+    "menu": "Abrir el menú",
+    "menuClose": "Cerrar el menú",
+    "mainNav": "Navegación principal",
+    "langSwitch": "Cambiar el idioma",
+    "home": "Maria Morreres — Inicio",
+    "newTab": "(se abre en una pestaña nueva)"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "support": "Acompañamiento",
+    "resources": "Recursos y reflexiones",
+    "book": "Reserva una sesión"
+  },
+  "brand": {
+    "tagline": "Maria Morreres · Psicóloga"
+  },
+  "hero": {
+    "eyebrow": "Maria Morreres · Psicóloga general sanitaria",
+    "title": "No hace falta tener todas las respuestas <span class=\"hand-accent hand-accent--underline\">para empezar.</span>",
+    "lead": "Un espacio para comprender qué te pasa, explorar qué sientes y encontrar nuevas maneras de relacionarte contigo y con los demás.",
+    "cta1": "Reserva una sesión",
+    "cta2": "Conóceme",
+    "note": "Podemos ir descubriéndolo juntas.",
+    "alt": "Retrato de Maria Morreres sonriendo, con una camiseta de rayas",
+    "altSmall": "Un árbol solitario en una colina al atardecer"
+  },
+  "intro": {
+    "text": "A veces sabemos qué nos pasa. Otras, solo sentimos que algo no acaba de encajar. No hace falta tener claro qué quieres trabajar para empezar: podemos ir descubriéndolo juntas, a tu ritmo."
+  },
+  "areas": {
+    "title": "¿En qué te puedo <span class=\"hand-accent hand-accent--underline\">acompañar?</span>",
+    "i1": "Infancia y adolescencia",
+    "i2": "Personas adultas",
+    "i3": "Autoestima e identidad",
+    "i4": "Ansiedad y miedos",
+    "i5": "Vínculos y relaciones",
+    "i6": "Duelo y cambios vitales",
+    "cta": "Descubre el acompañamiento"
+  },
+  "quote": {
+    "l1": "Un vínculo seguro no nos impide marchar.",
+    "l2": "Nos da un lugar al que volver.",
+    "alt": "Una persona en bicicleta por un camino que se acerca al mar, bajo un cielo cargado de nubes"
+  },
+  "outside": {
+    "kicker": "Más allá de la consulta",
+    "title": "Un espacio también fuera de consulta",
+    "text": "La psicología no termina cuando salimos de consulta. Pronto encontrarás aquí pequeñas propuestas, materiales y reflexiones para seguir explorando lo que te mueve.",
+    "soon": "Próximamente disponible"
+  },
+  "about": {
+    "kicker": "Sobre mí",
+    "title": "Hola, soy Maria Morreres.",
+    "lead": "Psicóloga general sanitaria colegiada. También soy la hermana pequeña de la familia, amiga y compañera.",
+    "p1": "Entiendo la vida y sus vínculos como un conjunto de piezas. Algunas encajan con facilidad, casi sin darnos cuenta. Otras, en cambio, parece que no terminen de encontrar su lugar.",
+    "p2": "Para mí, la psicología tiene mucho que ver con esto: con detenernos, escuchar, comprender y descubrir cómo podemos dar sentido a lo que nos pasa.",
+    "p3": "Desde una mirada cercana, integradora y respetuosa con los ritmos de cada persona, ofrezco un espacio donde poder expresarse, explorar las propias emociones y encontrar herramientas para afrontar las dificultades del día a día.",
+    "p4": "No se trata de cambiar quiénes somos, sino de entendernos mejor y descubrir nuevas maneras de relacionarnos con nosotros mismos, con los demás y con lo que nos rodea.",
+    "workTitle": "Mi manera de trabajar",
+    "workText": "Me gusta incorporar recursos visuales, creativos y vivenciales cuando tienen sentido dentro del proceso. Entiendo el diagnóstico como una posible herramienta de comprensión, no como una definición de quién es una persona. El acompañamiento se adapta a cada historia, necesidad y momento vital.",
+    "eduTitle": "Formación",
+    "edu1": "Grado en Psicología — Blanquerna, Universitat Ramon Llull",
+    "edu2": "Máster en Psicología General Sanitaria — Universitat de València",
+    "edu3": "Máster en Estrategia y Creatividad — Blanquerna, Universitat Ramon Llull",
+    "copc": "Colegiada en el COPC, n.º [número pendiente]",
+    "alt": "Maria Morreres escribiendo en una libreta, sentada en un sillón negro",
+    "altSmall": "Maria Morreres en su despacho, sonriendo frente al ordenador"
+  },
+  "support": {
+    "kicker": "Acompañamiento",
+    "title": "Cada historia tiene su ritmo.",
+    "childTitle": "Infancia",
+    "childText": "Acompañar a los niños y niñas a comprender qué sienten, expresar sus necesidades y desarrollar herramientas para afrontar situaciones difíciles. El juego y los recursos creativos pueden facilitar este proceso. La colaboración con las familias forma parte del acompañamiento cuando es necesario.",
+    "teenTitle": "Adolescencia",
+    "teenText": "La adolescencia es una etapa de cambios, preguntas y construcción de la identidad. Un espacio propio puede ayudar a explorar la autoestima, las relaciones, la presión social, los miedos y la manera de estar en el mundo.",
+    "adultTitle": "Personas adultas",
+    "adultText": "Un espacio para comprender patrones, emociones y experiencias que generan malestar, explorar las propias necesidades y construir maneras de afrontar las dificultades que tengan sentido para cada persona.",
+    "workAreas": "Áreas de <span class=\"hand-accent hand-accent--underline\">trabajo</span>",
+    "w1": "Autoestima y autoconocimiento",
+    "w2": "Regulación emocional",
+    "w3": "Ansiedad y miedo",
+    "w4": "Vínculos y relaciones",
+    "w5": "Duelo y cambios vitales",
+    "w6": "Dificultades sociales y acoso escolar",
+    "w7": "Uso de pantallas",
+    "w8": "Adaptación a cambios familiares",
+    "startTitle": "Cómo <span class=\"hand-accent hand-accent--underline\">empezar</span>",
+    "startText": "En la primera sesión nos conoceremos, hablaremos de lo que te trae a consulta y valoraremos qué tipo de acompañamiento puede ajustarse a tus necesidades. No hace falta preparar nada ni saber por dónde empezar.",
+    "startCta": "Reserva una primera sesión en Doctoralia",
+    "altChild": "Una niña sonriendo y sacando la lengua",
+    "altTeen": "Un camino que baja entre rocas hacia el mar",
+    "altAdult": "Maria Morreres escribiendo en una libreta"
+  },
+  "resources": {
+    "kicker": "Para llevarte",
+    "title": "Recursos",
+    "text": "Pequeñas herramientas para mirar hacia dentro, poner palabras a lo que sentimos y abrir nuevas preguntas. Puedes descargar los materiales gratuitamente y utilizarlos a tu ritmo.",
+    "r1Title": "La mochila que llevo",
+    "r1Text": "Identificar responsabilidades y preocupaciones que cargamos.",
+    "r2Title": "Lo que me llevo",
+    "r2Text": "Una reflexión sobre experiencias, aprendizajes y lo que elegimos conservar.",
+    "r3Title": "No todo lo que pienso es un hecho",
+    "r3Text": "Diferenciar pensamientos, interpretaciones y hechos.",
+    "r4Title": "Mi mapa emocional",
+    "r4Text": "Explorar emociones y necesidades en diferentes espacios de nuestra vida.",
+    "r5Title": "Una carta a mi yo de mañana",
+    "r5Text": "Una propuesta de reflexión y autocuidado.",
+    "download": "Descarga el recurso",
+    "soon": "Próximamente",
+    "pdf": "PDF · gratuito · sin registro",
+    "disclaimer": "Los materiales no sustituyen la evaluación ni el acompañamiento psicológico individualizado."
+  },
+  "reflections": {
+    "kicker": "Una mirada a lo cotidiano",
+    "title": "Reflexiones",
+    "text": "Un lugar para compartir preguntas, ideas y pequeñas reflexiones sobre la psicología y nuestra manera de vivir, sentir y vincularnos.",
+    "label": "Primer artículo",
+    "articleTitle": "Poner límites también es cuidar",
+    "articleText": "A veces confundimos cuidar una relación con estar siempre disponibles. Decir que no puede despertar culpa, especialmente cuando hemos aprendido a priorizar las necesidades de los demás. Pero reconocer nuestros límites nos permite relacionarnos de una manera más consciente. Quizá la pregunta no es únicamente qué necesita la otra persona, sino también qué necesito yo para estar presente en esa relación.",
+    "otherTitle": "Próximamente",
+    "t1": "¿Por qué me cuesta pedir ayuda?",
+    "t2": "Acompañar sin resolverlo todo",
+    "t3": "No saber qué siento también es un punto de partida",
+    "alt": "Un campo abierto bajo un cielo de nubes, con una casa al fondo"
+  },
+  "faq": {
+    "kicker": "Dudas habituales",
+    "title": "Preguntas frecuentes",
+    "q1": "¿Necesito saber qué me pasa antes de empezar?",
+    "a1": "No. La primera sesión también sirve para explorar qué te preocupa y qué necesitas.",
+    "q2": "¿Cuánto cuesta una sesión?",
+    "a2": "Primera sesión: 60 €. Sesiones posteriores: 50 €.",
+    "q3": "¿Cuánto dura una sesión?",
+    "a3": "[Duración pendiente de confirmar]",
+    "q4": "¿Cómo funciona la terapia con menores?",
+    "a4": "Se adapta a la edad y las necesidades del menor, con la participación de sus responsables legales cuando corresponda y respetando su intimidad y el marco legal.",
+    "q5": "¿Lo que cuento en consulta es confidencial?",
+    "a5": "La información se trata de manera confidencial, dentro de los límites legales y deontológicos aplicables, que se explican al iniciar el proceso.",
+    "q6": "¿Puedo cancelar o cambiar una visita?",
+    "a6": "[Política de cancelación pendiente de incorporar]",
+    "q7": "¿Hay sesiones en línea?",
+    "a7": "[Modalidad en línea pendiente de confirmar]"
+  },
+  "contact": {
+    "kicker": "Contacto y reserva",
+    "title": "¿Te gustaría empezar?",
+    "text": "Puedes consultar la disponibilidad y reservar directamente a través de Doctoralia.",
+    "closing": "Cada proceso empieza de una manera distinta. Si sientes que este puede ser tu momento, podemos conocernos.",
+    "closingCta": "Reserva una primera sesión",
+    "widgetNote": "Agenda en línea en Doctoralia",
+    "openDoctoralia": "Abre mi perfil en Doctoralia",
+    "locations": "Ubicaciones",
+    "locationsText": "[Centros y direcciones pendientes de confirmar]",
+    "email": "Correo profesional",
+    "emailText": "[correo pendiente]",
+    "instagram": "Instagram",
+    "instagramText": "[usuario pendiente]",
+    "widgetFallback": "Reserve una cita",
+    "widgetTitle": "Widget de reserva de citas"
+  },
+  "footer": {
+    "text": "Maria Morreres · Psicóloga general sanitaria",
+    "legal": "Aviso legal",
+    "privacy": "Política de privacidad",
+    "cookies": "Cookies",
+    "rights": "Todos los derechos reservados.",
+    "top": "Volver arriba"
+  },
+  "legal": {
+    "title": "Información legal",
+    "pending": "Página pendiente de redacción y revisión legal antes de su publicación.",
+    "legalTitle": "Aviso legal",
+    "legalText": "[Datos identificativos de la titular, número de colegiación y datos de contacto. Pendiente.]",
+    "privacyTitle": "Política de privacidad",
+    "privacyText": "[Tratamiento de datos personales, finalidad, derechos y contacto. Pendiente. No se solicitará información clínica en formularios generales.]",
+    "cookiesTitle": "Política de cookies",
+    "cookiesText": "[Cookies y tecnologías utilizadas, incluido el widget de reservas de Doctoralia, y gestión del consentimiento. Pendiente.]",
+    "back": "Volver al inicio"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "Esta página no existe o ha cambiado de sitio.",
+    "back": "Volver al inicio"
+  }
+}

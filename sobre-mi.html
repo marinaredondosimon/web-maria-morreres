@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <!-- @include head-common -->
+    <title data-i18n="meta.about.title"></title>
+    <meta name="description" content="" data-i18n-attr="content:meta.about.description" />
+    <link rel="canonical" href="%VITE_SITE_URL%/sobre-mi.html" />
+    <meta property="og:title" content="" data-i18n-attr="content:meta.about.title" />
+    <meta property="og:description" content="" data-i18n-attr="content:meta.about.description" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#contingut" data-i18n="a11y.skip"></a>
+    <!-- @include sprite -->
+    <!-- @include header -->
+
+    <main id="contingut" tabindex="-1">
+      <section class="about section" id="sobre-mi" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-photos">
+            <figure class="photo photo--lg tape-top tape--sand" style="--rot: 1.4deg">
+              <img src="/images/maria-escrivint-800.jpg" fetchpriority="high" srcset="/images/maria-escrivint-800.jpg 600w, /images/maria-escrivint-1600.jpg 768w" sizes="(min-width: 900px) 38vw, 80vw" width="600" height="800" data-i18n-attr="alt:about.alt" />
+            </figure>
+            <figure class="photo photo--sm photo--sketch sketch--sage" style="--rot: -3deg">
+              <img src="/images/maria-consulta-800.jpg" srcset="/images/maria-consulta-800.jpg 600w, /images/maria-consulta-1600.jpg 768w" sizes="(min-width: 900px) 40vw, 90vw" width="600" height="800" data-i18n-attr="alt:about.altSmall" />
+            </figure>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow" data-i18n="about.kicker"></p>
+            <h1 class="page-title" id="about-title" data-i18n="about.title"></h1>
+            <p class="lead" data-i18n="about.lead"></p>
+            <p data-i18n="about.p1"></p>
+            <p data-i18n="about.p2"></p>
+            <p data-i18n="about.p3"></p>
+            <p data-i18n="about.p4"></p>
+
+            <div class="about-cards">
+              <article class="note-card">
+                <h2 class="h3" data-i18n="about.workTitle"></h2>
+                <p data-i18n="about.workText"></p>
+              </article>
+              <article class="note-card note-card--green">
+                <h2 class="h3" data-i18n="about.eduTitle"></h2>
+                <ul role="list" class="plain-list">
+                  <li data-i18n="about.edu1"></li>
+                  <li data-i18n="about.edu2"></li>
+                  <li data-i18n="about.edu3"></li>
+                  <!-- Quan hi hagi número de col·legiació: treure l'atribut "hidden" i completar el text a src/locales/*.json -->
+                  <li data-i18n="about.copc" data-pending hidden></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- @include cta -->
+    </main>
+
+    <!-- @include footer -->
+  </body>
+</html>
