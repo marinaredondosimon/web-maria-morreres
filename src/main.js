@@ -1,5 +1,6 @@
 import { initI18n, t } from './i18n.js'
 import { initDoctoralia } from './doctoralia.js'
+import './styles/main.css'
 
 initI18n()
 document.documentElement.classList.remove('i18n-pending')
